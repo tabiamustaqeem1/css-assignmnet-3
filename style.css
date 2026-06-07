@@ -1,0 +1,38 @@
+*{
+    color: rgb(42, 41, 41);
+    background-color: gray;
+}
+h1{
+    color: rgb(2, 2, 67);
+    background-color: rgb(91, 253, 253);
+}
+#main{
+    color: rgb(30, 2, 55);
+    background-color: rgb(151, 123, 177);
+}
+
+
+.color{
+    color: goldenrod;
+    background-color: ivory;
+
+}
+.nav{
+    color: forestgreen;
+        background-color: lightyellow;}
+
+.intro{
+    color: teal;
+    background-color: lightcyan;}
+    a{ color: forestgreen;
+        background-color: lightyellow;    }
+
+#footer{
+    color: rgb(37, 19, 54);
+    background-color: rgb(157, 118, 193);
+}
+.content{
+    color: darkred;
+    background-color: mistyrose;
+
+}
